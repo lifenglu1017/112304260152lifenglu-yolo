@@ -1,0 +1,63 @@
+# Git忽略文件
+
+## 数据和模型
+data/
+train/
+val/
+test/
+*.pt
+*.pth
+*.pkl
+*.ckpt
+
+## 训练输出
+runs/
+weights/
+*.log
+
+## Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+## 提交文件
+submission.csv
+sample_submission.csv
+*.csv
+
+## 日志和临时文件
+*.log
+*.txt
+output.txt
+*.tmp
+
+## IDE和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+## Jupyter Notebook
+.ipynb_checkpoints/
+
+## CUDA缓存
+*.cublas
+*.cudnn
+*.cubin
+
+## 其他
+*.bak
+*.backup
+.env
+.venv
+env/
+venv/
